@@ -1,0 +1,149 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #020617;
+  color: #e5e7eb;
+  overflow: hidden;
+}
+
+#app-container {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Map on the left */
+#map {
+  flex: 3;
+}
+
+/* Side panel on the right */
+#side-panel {
+  flex: 1;
+  background-color: #020617;
+  color: #e5e7eb;
+  padding: 12px 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-left: 1px solid #111827;
+}
+
+/* Header section */
+#header .title {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+#header .subtitle {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.controls {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  cursor: pointer;
+  background-color: #111827;
+  color: #e5e7eb;
+}
+
+button:hover {
+  background-color: #1f2937;
+}
+
+.pill {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+}
+
+.pill-running {
+  background-color: #064e3b;
+  color: #bbf7d0;
+}
+
+.pill-paused {
+  background-color: #1f2937;
+  color: #9ca3af;
+}
+
+/* Sections */
+#rf-section h3,
+#uav-section h3 {
+  margin: 4px 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.kv-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.kv-table td {
+  padding: 2px 0;
+}
+
+.kv-table td:first-child {
+  color: #9ca3af;
+}
+
+/* UAV table */
+#uav-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10px;
+}
+
+#uav-table th,
+#uav-table td {
+  padding: 2px 4px;
+  border-bottom: 1px solid #111827;
+  text-align: right;
+}
+
+#uav-table th:first-child,
+#uav-table td:first-child {
+  text-align: left;
+}
+
+/* Map icons as divIcon shapes */
+.tower-true-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: #b91c1c;
+  border: 2px solid #fecaca;
+  box-shadow: 0 0 4px rgba(0,0,0,0.6);
+}
+
+.tower-est-icon {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #1d4ed8;
+  border: 2px solid #bfdbfe;
+  box-shadow: 0 0 4px rgba(0,0,0,0.6);
+}
+
+.uav-label {
+  font-size: 9px;
+  font-weight: 600;
+  color: #000;
+}
+
